@@ -45,9 +45,7 @@ Validate the HTML and CSS code and execute the web application in Localhost.
 
 ```
 ## OUTPUT
-
-<<img width="1600" height="900" alt="WhatsApp Image 2026-12-04 at 9 07 10 AM" src="https://github.com/user-attachments/assets/b19c6b23-01ce-4b2b-abe9-af1bc8fa4c55" />
-
+<img width="1600" height="900" alt="timetable" src="https://github.com/user-attachments/assets/48463f63-9b3e-467f-be1e-2e79689744b6" />
 
 ## RESULT
 Thus the program for creating Smiley using HTML5 Canvas graphics is successfully executed.
