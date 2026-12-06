@@ -1,5 +1,5 @@
 # Ex07 Smiley Drawing using HTML5 Canvas
-## Date:04/12/2026
+## Date:6/12/2026
 ## AIM:
 To design a web application to draw a smiley face using HTML5 Canvas and JavaScript.
 ## DESIGN STEPS:
@@ -24,28 +24,74 @@ Validate the HTML and CSS code and execute the web application in Localhost.
 ## PROGRAM
 ```
 <html>
-<body style="background-color: lightgray; text-align: center;">
+<head>
+    <title>HTML 5 CANVAS</title>
+</head>
 
-<svg width="548" height="408" viewBox="0 0 1096 817">
-  <circle cx="549" cy="311" r="248" fill="lime" stroke="black" />
+<body bgcolor="yellow">
+<center>
+<canvas id="myCanvas" width="800" height="750">
+</canvas>
 
-  <ellipse cx="459" cy="256" rx="52" ry="35" fill="white" stroke="black" />
-  <circle cx="459" cy="256" r="19" fill="black" />
+<script>
 
-  <ellipse cx="638" cy="256" rx="52" ry="35" fill="white" stroke="black" />
-  <circle cx="638" cy="256" r="19" fill="black" />
+var c = document.getElementById("myCanvas");
+var ctx = c.getContext("2d");
 
-  <path d="M 411 394 L 686 394 Q 686 476 548 476 Q 411 476 411 394 Z" fill="red" stroke="black" />
+ctx.beginPath();
+ctx.arc(400, 300, 250, 0, 2*Math.PI);
+ctx.fillStyle = "lime";
+ctx.fill();
+ctx.lineWidth = 2;
+ctx.strokeStyle = "black";
+ctx.stroke();
 
-  <text x="556" y="668" font-size="64" font-weight="bold" fill="blue" text-anchor="middle" font-family="Arial">KARTHI</text>
-</svg>
+ctx.beginPath();
+ctx.arc(300, 240, 45, 0, 2*Math.PI);
+ctx.fillStyle = "white";
+ctx.fill();
+ctx.strokeStyle = "black";
+ctx.stroke();
 
+ctx.beginPath();
+ctx.arc(500, 240, 45, 0, 2*Math.PI);
+ctx.fillStyle = "white";
+ctx.fill();
+ctx.strokeStyle = "black";
+ctx.stroke();
+
+ctx.beginPath();
+ctx.arc(300, 264, 22, 0, 2*Math.PI);
+ctx.fillStyle = "black";
+ctx.fill();
+
+ctx.beginPath();
+ctx.arc(500, 264, 22, 0, 2*Math.PI);
+ctx.fillStyle = "black";
+ctx.fill();
+
+ctx.beginPath();
+ctx.moveTo(250, 370);
+ctx.arc(400, 360, 145, 0, Math.PI);
+ctx.lineTo(260, 380);
+ctx.fillStyle = "red";
+ctx.fill();
+
+ctx.strokeStyle = "black";
+ctx.stroke();
+ctx.font = "bold 50px Arial";
+
+ctx.fillStyle = "blue";
+ctx.fillText("Karthikeyan J", 280, 650);
+</script>
+</center>
 </body>
 </html>
 
 ```
 ## OUTPUT
-<img width="1600" height="900" alt="timetable" src="https://github.com/user-attachments/assets/48463f63-9b3e-467f-be1e-2e79689744b6" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/64ced1a5-c610-4477-9c1a-45af33bb7abc" />
+
 
 ## RESULT
 Thus the program for creating Smiley using HTML5 Canvas graphics is successfully executed.
