@@ -1,5 +1,5 @@
 # Ex07 Smiley Drawing using HTML5 Canvas
-## Date:6/12/2026
+## Date:7/12/2026
 ## AIM:
 To design a web application to draw a smiley face using HTML5 Canvas and JavaScript.
 ## DESIGN STEPS:
@@ -23,74 +23,65 @@ Validate the HTML and CSS code and execute the web application in Localhost.
 
 ## PROGRAM
 ```
+
 <html>
 <head>
-    <title>HTML 5 CANVAS</title>
+<title>Smiley Face</title>
 </head>
 
 <body bgcolor="yellow">
 <center>
-<canvas id="myCanvas" width="800" height="750">
-</canvas>
+
+<canvas id="myCanvas" width="800" height="750"></canvas>
 
 <script>
 
 var c = document.getElementById("myCanvas");
 var ctx = c.getContext("2d");
 
-ctx.beginPath();
-ctx.arc(400, 300, 250, 0, 2*Math.PI);
-ctx.fillStyle = "lime";
-ctx.fill();
-ctx.lineWidth = 2;
-ctx.strokeStyle = "black";
-ctx.stroke();
 
 ctx.beginPath();
-ctx.arc(300, 240, 45, 0, 2*Math.PI);
+ctx.arc(400,300,200,0,2*Math.PI);
+ctx.fillStyle = "green";
+ctx.fill();
+
+ctx.beginPath();
+ctx.arc(330,250,30,0,2*Math.PI);
 ctx.fillStyle = "white";
 ctx.fill();
-ctx.strokeStyle = "black";
-ctx.stroke();
 
 ctx.beginPath();
-ctx.arc(500, 240, 45, 0, 2*Math.PI);
-ctx.fillStyle = "white";
+ctx.arc(470,250,30,0,2*Math.PI);
 ctx.fill();
-ctx.strokeStyle = "black";
-ctx.stroke();
 
 ctx.beginPath();
-ctx.arc(300, 264, 22, 0, 2*Math.PI);
+ctx.arc(330,260,15,0,2*Math.PI);
 ctx.fillStyle = "black";
 ctx.fill();
 
 ctx.beginPath();
-ctx.arc(500, 264, 22, 0, 2*Math.PI);
-ctx.fillStyle = "black";
+ctx.arc(470,260,15,0,2*Math.PI);
 ctx.fill();
 
 ctx.beginPath();
-ctx.moveTo(250, 370);
-ctx.arc(400, 360, 145, 0, Math.PI);
-ctx.lineTo(260, 380);
+ctx.arc(400,350,80,0,Math.PI);
 ctx.fillStyle = "red";
 ctx.fill();
+ctx.font="30px Arial";
+ctx.fillstyle="blue";
+ctx.fillText("Karthikeyan J",295,90);
 
-ctx.strokeStyle = "black";
-ctx.stroke();
-ctx.font = "bold 50px Arial";
-
-ctx.fillStyle = "blue";
-ctx.fillText("Karthikeyan J", 280, 650);
 </script>
+
 </center>
 </body>
 </html>
 
+
 ```
 ## OUTPUT
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/64ced1a5-c610-4477-9c1a-45af33bb7abc" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/0dd37def-7a93-466a-b41c-e9aefdeb6df8" />
+
 
 
 ## RESULT
